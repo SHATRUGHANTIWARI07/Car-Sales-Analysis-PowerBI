@@ -4,9 +4,7 @@ An interactive Power BI dashboard designed to analyze car sales performance, rev
 
 ## 📊 Dashboard Preview
 
-![Car Sales Dashboard](./Car%20Sales%20Dashboard%281%29.png)
-
-> Keep the screenshot file `Car Sales Dashboard(1).webp` in the same folder as this README so GitHub can display the preview.
+![Car Sales Dashboard](./Car%20Sales%20Dashboard.png)
 
 ## 🔍 Dashboard Highlights
 
